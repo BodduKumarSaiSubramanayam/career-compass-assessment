@@ -1,0 +1,4 @@
+# Surge deployment artifacts
+*.webp
+.DS_Store
+Thumbs.db
